@@ -1,0 +1,27 @@
+{
+  "format": 2,
+  "name": "organization",
+  "org": {
+    "name": "weivel",
+    "parent": {
+      "id": "git:cf5aa1eb94fb0985cc8ec0a174ca17814263b4cc",
+      "at": [
+        "github:1484790995"
+      ]
+    },
+    "accounts": [
+      {
+        "provider": "github"
+      }
+    ],
+    "rules": {
+      "repo": {
+        "id": "git:695bdf55f2f452af9ead8ffd6768133ae8dd5030",
+        "at": [
+          "github:1467481351"
+        ]
+      },
+      "path": "RULES.md"
+    }
+  }
+}
